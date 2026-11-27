@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kunci</string>
+    <string name="admin_explanation">Izin ini hanya dipakai untuk mengunci layar saat ikon Kunci diketuk. Aplikasi tidak bisa menghapus data atau mengubah sandi.</string>
+    <string name="admin_denied">Izin administrator perangkat diperlukan untuk mengunci layar.</string>
+</resources>
